@@ -32,7 +32,7 @@ export const SKILLS: Record<string, SkillConfig> = {
     skillDir: join(SKILLS_DIR, 'react-best-practices'),
     rulesDir: join(SKILLS_DIR, 'react-best-practices/rules'),
     metadataFile: join(SKILLS_DIR, 'react-best-practices/metadata.json'),
-    outputFile: join(SKILLS_DIR, 'react-best-practices/AGENTS.md'),
+    outputFile: join(SKILLS_DIR, 'react-best-practices/REFERENCE.md'),
     testCasesFile: join(BUILD_DIR, 'test-cases.json'),
     sectionMap: {
       async: 1,
@@ -52,7 +52,7 @@ export const SKILLS: Record<string, SkillConfig> = {
     skillDir: join(SKILLS_DIR, 'react-native-skills'),
     rulesDir: join(SKILLS_DIR, 'react-native-skills/rules'),
     metadataFile: join(SKILLS_DIR, 'react-native-skills/metadata.json'),
-    outputFile: join(SKILLS_DIR, 'react-native-skills/AGENTS.md'),
+    outputFile: join(SKILLS_DIR, 'react-native-skills/REFERENCE.md'),
     testCasesFile: join(BUILD_DIR, 'test-cases.react-native-skills.json'),
     sectionMap: {
       rendering: 1,
@@ -78,7 +78,7 @@ export const SKILLS: Record<string, SkillConfig> = {
     skillDir: join(SKILLS_DIR, 'composition-patterns'),
     rulesDir: join(SKILLS_DIR, 'composition-patterns/rules'),
     metadataFile: join(SKILLS_DIR, 'composition-patterns/metadata.json'),
-    outputFile: join(SKILLS_DIR, 'composition-patterns/AGENTS.md'),
+    outputFile: join(SKILLS_DIR, 'composition-patterns/REFERENCE.md'),
     testCasesFile: join(BUILD_DIR, 'test-cases.composition-patterns.json'),
     sectionMap: {
       architecture: 1,
