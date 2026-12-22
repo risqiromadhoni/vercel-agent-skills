@@ -37,4 +37,4 @@ jobs:
       - run: pnpm build
       # Runs from working-directory, so paths to skills/ are relative to packages/react-best-practices-build.
       - name: Drift gate (generated files match committed output)
-        run: git diff --exit-code -- ../../skills/react-best-practices/AGENTS.md ../../skills/composition-patterns/AGENTS.md ../../skills/react-native-skills/AGENTS.md test-cases.json test-cases.composition-patterns.json test-cases.react-native-skills.json || (echo "::error::Generated files are stale. Run 'pnpm build' in packages/react-best-practices-build and commit." && exit 1)
+        run: git diff --exit-code -- ../../skills/react-best-practices/REFERENCE.md ../../skills/composition-patterns/REFERENCE.md ../../skills/react-native-skills/REFERENCE.md test-cases.json test-cases.composition-patterns.json test-cases.react-native-skills.json || (echo "::error::Generated files are stale. Run 'pnpm build' in packages/react-best-practices-build and commit." && exit 1)

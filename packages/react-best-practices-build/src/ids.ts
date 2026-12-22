@@ -1,5 +1,5 @@
 /**
- * Rule ID assignment shared by the AGENTS.md build and test-case extraction
+ * Rule ID assignment shared by the REFERENCE.md build and test-case extraction
  */
 
 import { Rule } from './types.js'
