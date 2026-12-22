@@ -10,7 +10,7 @@ A structured repository for creating and maintaining React Best Practices optimi
   - `area-description.md` - Individual rule files
 - `packages/react-best-practices-build/src/` - Build scripts and utilities (outside this folder)
 - `metadata.json` - Document metadata (version, organization, abstract)
-- __`AGENTS.md`__ - Compiled output (generated)
+- __`REFERENCE.md`__ - Compiled output (generated)
 - __`packages/react-best-practices-build/test-cases.json`__ - Test cases for LLM evaluation (generated)
 
 ## Getting Started
@@ -27,7 +27,7 @@ The build tooling lives in `packages/react-best-practices-build/`. Run these com
    cd packages/react-best-practices-build && pnpm validate
    ```
 
-3. Build AGENTS.md from rules:
+3. Build REFERENCE.md from rules:
    ```bash
    cd packages/react-best-practices-build && pnpm build
    ```
@@ -55,7 +55,7 @@ Rule examples are checked by the cross-framework bench (Next.js 16 and TanStack 
    - `advanced-` for Advanced Patterns (Section 8)
 3. Fill in the frontmatter and content
 4. Ensure you have clear examples with explanations
-5. Run `pnpm validate && pnpm build` from `packages/react-best-practices-build/` to regenerate AGENTS.md and test-cases.json
+5. Run `pnpm validate && pnpm build` from `packages/react-best-practices-build/` to regenerate REFERENCE.md and test-cases.json
 
 ## Rule File Structure
 
@@ -110,7 +110,7 @@ Reference: [Link](https://example.com)
 
 Run from `packages/react-best-practices-build/`:
 
-- `pnpm build` - Compile rules into AGENTS.md
+- `pnpm build` - Compile rules into REFERENCE.md
 - `pnpm validate` - Validate all rule files
 - `pnpm extract-tests` - Extract test cases for LLM evaluation
 - `pnpm dev` - Build and validate
@@ -123,7 +123,7 @@ When adding or modifying rules:
 2. Follow the `_template.md` structure
 3. Include clear bad/good examples with explanations
 4. Add appropriate tags
-5. Run `pnpm validate && pnpm build` from `packages/react-best-practices-build/` to regenerate AGENTS.md and test-cases.json
+5. Run `pnpm validate && pnpm build` from `packages/react-best-practices-build/` to regenerate REFERENCE.md and test-cases.json
 6. Rules are automatically sorted by title - no need to manage numbers!
 
 ## Acknowledgments

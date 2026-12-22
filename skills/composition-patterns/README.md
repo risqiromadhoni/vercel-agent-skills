@@ -11,7 +11,7 @@ lifting state, and composing internals.
   - `_template.md` - Template for creating new rules
   - `area-description.md` - Individual rule files
 - `metadata.json` - Document metadata (version, organization, abstract)
-- **`AGENTS.md`** - Compiled output (generated)
+- **`REFERENCE.md`** - Compiled output (generated)
 
 ## Rules
 
@@ -56,7 +56,7 @@ Before committing a change to these rules, validate and regenerate from the buil
 cd packages/react-best-practices-build && pnpm validate && pnpm build
 ```
 
-`pnpm validate` checks every rule file. `pnpm build` regenerates `AGENTS.md` and `packages/react-best-practices-build/test-cases.composition-patterns.json`.
+`pnpm validate` checks every rule file. `pnpm build` regenerates `REFERENCE.md` and `packages/react-best-practices-build/test-cases.composition-patterns.json`.
 
 Rule examples are also checked by the cross-framework bench in `packages/skill-bench/`, which targets Next.js 16 and TanStack Start:
 

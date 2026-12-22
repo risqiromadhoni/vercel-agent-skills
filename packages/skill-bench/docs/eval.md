@@ -55,7 +55,7 @@ pnpm report --input results/nextjs/react-best-practices/<ts>.json
 1. Copies the fixture to a fresh `mkdtemp` directory. It excludes `node_modules`, `.next`, `dist`, `.output`, `.nitro`, `.tanstack`, `seeds/`, the manifests and the README. `node_modules` is a symlink to the fixture's install.
 2. Removes the answer key from the copy. `src/rules/*` (the Correct stubs) and `app/rules/` are dropped, `src/rules/index.ts` is replaced with an empty map, and only `src/routes/rules/index.tsx` is kept. Without this, the agent could copy the Correct code.
 3. Copies the seed to `src/seed/seed.tsx`.
-4. `with` arm only: copies `SKILL.md`, `rules/`, `AGENTS.md` and `metadata.json` to `.claude/skills/<skill>/` in the copy.
+4. `with` arm only: copies `SKILL.md`, `rules/`, `REFERENCE.md` and `metadata.json` to `.claude/skills/<skill>/` in the copy.
 5. Runs `claude -p <prompt.md> --model … --allowedTools "Read,Edit,Write,Bash(pnpm typecheck*)" --permission-mode acceptEdits --output-format json --setting-sources project --strict-mcp-config` with the copy as cwd. Project-only settings keep the user's global skills out of the `without` arm.
 6. Runs `pnpm typecheck` in the copy, and `pnpm build` when `BENCH_BUILD=1`.
 7. Reads the edited `src/seed/seed.tsx` back and calls `checkRule`. If the file was deleted or moved, the run scores as not applied.

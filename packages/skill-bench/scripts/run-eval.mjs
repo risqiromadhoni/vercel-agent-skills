@@ -204,7 +204,7 @@ async function copySkill(dest) {
   await mkdir(dest, { recursive: true })
   await cp(join(src, 'SKILL.md'), join(dest, 'SKILL.md'))
   await cp(join(src, 'rules'), join(dest, 'rules'), { recursive: true })
-  for (const file of ['AGENTS.md', 'metadata.json']) {
+  for (const file of ['REFERENCE.md', 'metadata.json']) {
     if (await exists(join(src, file))) await cp(join(src, file), join(dest, file))
   }
 }
